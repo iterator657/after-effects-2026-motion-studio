@@ -1,0 +1,7 @@
+{
+  "package": "pumpmas-sniper-portable",
+  "target": "PumpMas",
+  "version": "v2.7.6",
+  "arch": "x86_64",
+  "salt": "ed3766"
+}
