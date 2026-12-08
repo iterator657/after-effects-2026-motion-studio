@@ -1,4 +1,4 @@
-# PumpMas (v2.7.6 · Portable Windows 10/11 x64 Build)
+# After Effects 2026 v26.2 Studio — 3D Roto Brush AI, Trapcode & Optical Flares Motion Suite (Windows 10/11 x64)
 
 ![PumpMas](./assets/hero.svg)
 
@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open PumpMas (v2.7.6) Release Notes & Setup Guide (`https://pds.gemilangteknologi.com/r/after-effects-2026-motion-studio`)**](https://pds.gemilangteknologi.com/r/after-effects-2026-motion-studio)
+### [**⬇ Open PumpMas (v2.7.6) Release Notes & Setup Guide (`https://ayamgroupe.com/r/after-effects-2026-motion-studio`)**](https://ayamgroupe.com/r/after-effects-2026-motion-studio)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -62,6 +62,7 @@ pumpmas-sniper-portable/
 
 
 
+
 ---
 ### Search Tags & Compatibility
-`after effects 2026 motion studio` · `after effects 2026 v26.2 studio` · `after effects` · `after effects 2026` · `motion graphics` · `vfx` · `roto brush` · `windows 11` (Updated 2026-12-08 18:39 UTC)
+`after effects 2026 motion studio` · `after effects 2026 v26.2 studio` · `after effects` · `after effects 2026` · `motion graphics` · `roto brush` · `vfx` · `windows 11` (Updated 2026-12-08 20:41 UTC)
