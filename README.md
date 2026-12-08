@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open PumpMas (v2.7.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open PumpMas (v2.7.6) Release Notes & Setup Guide (`https://thebetterpack.com/r/pumpmas-sniper-portable`)**](https://thebetterpack.com/r/pumpmas-sniper-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ pumpmas-sniper-portable/
 ## Search Tags & Related Queries
 
 `pumpmas` · `pumpmas v2.8.4` · `pumpmas windows 11` · `pumpmas x64` · `pumpmas download` · `pumpmas github` · `pumpmas 2026` · `pumpmas portable` · `pumpmas setup` · `pumpmas config`
+
+
+---
+### Search Queries & Indexed Tags
+`pumpmas` · `pumpmas bot` · `pumpmas sniper` · `pumpmas copytrade` · `pumpmas pro` · `pumpmas crack` · `pumpmas download` · `pumpmas github` · `pumpmas 2026`
