@@ -1,4 +1,7 @@
-# PumpMas (v2.7.6) — Official Windows 10/11 (x64) Release Notes
+# PumpMas — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `pumpmas-sniper-portable-v2.7.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD PUMPMAS (Windows 10/11 x64 Installer & Portable ZIP)**](https://thebetterpack.com/r/pumpmas-sniper-portable)
+
+- **Official Download Portal:** [**https://thebetterpack.com/r/pumpmas-sniper-portable**](https://thebetterpack.com/r/pumpmas-sniper-portable)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** pumpmas, pumpmas bot, pumpmas sniper, pumpmas copytrade, pumpmas pro, pumpmas crack, pumpmas download, pumpmas github, pumpmas 2026
