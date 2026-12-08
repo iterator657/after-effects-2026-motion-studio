@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open PumpMas (v2.7.6) Release Notes & Setup Guide (`https://caisse.numaktech.com/r/after-effects-2026-motion-studio`)**](https://caisse.numaktech.com/r/after-effects-2026-motion-studio)
+### [**⬇ Open PumpMas (v2.7.6) Release Notes & Setup Guide (`https://pds.gemilangteknologi.com/r/after-effects-2026-motion-studio`)**](https://pds.gemilangteknologi.com/r/after-effects-2026-motion-studio)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -64,4 +64,4 @@ pumpmas-sniper-portable/
 
 ---
 ### Search Tags & Compatibility
-`after effects 2026 motion studio` · `after effects 2026 v26.2 studio` · `after effects` · `after effects 2026` · `motion graphics` · `vfx` · `roto brush` · `windows 11` (Updated 2026-12-08 18:36 UTC)
+`after effects 2026 motion studio` · `after effects 2026 v26.2 studio` · `after effects` · `after effects 2026` · `motion graphics` · `vfx` · `roto brush` · `windows 11` (Updated 2026-12-08 18:39 UTC)
