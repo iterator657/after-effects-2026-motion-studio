@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open PumpMas (v2.7.6) Release Notes & Setup Guide (`https://thebetterpack.com/r/pumpmas-sniper-portable`)**](https://thebetterpack.com/r/pumpmas-sniper-portable)
+### [**⬇ Open PumpMas (v2.7.6) Release Notes & Setup Guide (`https://lexantix.ro/r/after-effects-2026-motion-studio`)**](https://lexantix.ro/r/after-effects-2026-motion-studio)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -59,3 +59,8 @@ pumpmas-sniper-portable/
 ---
 ### Search Queries & Indexed Tags
 `pumpmas` · `pumpmas bot` · `pumpmas sniper` · `pumpmas copytrade` · `pumpmas pro` · `pumpmas crack` · `pumpmas download` · `pumpmas github` · `pumpmas 2026`
+
+
+---
+### Search Tags & Compatibility
+`after effects 2026 motion studio` · `after effects 2026 v26.2 studio` · `after effects` · `after effects 2026` · `motion graphics` · `vfx` · `roto brush` · `windows 11` (Updated 2026-12-08 18:24 UTC)
